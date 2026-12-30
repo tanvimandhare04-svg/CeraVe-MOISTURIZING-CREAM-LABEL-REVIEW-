@@ -1,6 +1,3 @@
-Here is the cleaned-up, properly formatted Markdown file with standardized tables ready to copy and save as `CeraVe-Moisturizing-Lotion-Label-Review.md`:
-
-```markdown
 # CeraVe Moisturizing Lotion for Normal to Dry Skin – Label Review
 
 As per the Drugs & Cosmetics Act, 1940, Section 3(aaa), a cosmetic means any article intended to be rubbed, poured, sprinkled or sprayed on, or introduced into, or otherwise applied to, the human body or any part thereof for cleansing, beautifying, promoting attractiveness, or altering the appearance, and includes any article intended for use as a component of a cosmetic.
